@@ -3,7 +3,7 @@ name = "dojo-ref"
 version = "0.1.0"
 edition = "2021"
 description = "Rust FFI binding for cuda-dojo's GPU chess referee (librefcuda.so)"
-license = "Apache-2.0"
+license-file = "../../LICENSE"
 
 [lib]
 name = "dojo_ref"

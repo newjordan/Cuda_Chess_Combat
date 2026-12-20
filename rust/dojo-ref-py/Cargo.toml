@@ -3,7 +3,7 @@ name = "dojo-ref-py"
 version = "0.1.0"
 edition = "2021"
 description = "Python bindings for the dojo-ref GPU chess referee"
-license = "Apache-2.0"
+license-file = "../../LICENSE"
 
 [lib]
 name = "dojo_ref"

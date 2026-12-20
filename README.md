@@ -118,7 +118,7 @@ bash combat_shipping/harness/run_comparison.sh --n 1000
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
 
 ## Acknowledgements
 ⠀
